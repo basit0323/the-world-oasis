@@ -10,7 +10,6 @@ import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { Toaster } from "react-hot-toast";
 import { DarkmodeProvider } from "./context/DarkmodeContext";
 
-// ✅ Lazy-loaded pages
 const Dashboard = lazy(() => import("./pages/Dashboard"));
 const Bookings = lazy(() => import("./pages/Bookings"));
 const Booking = lazy(() => import("./pages/Booking"));
